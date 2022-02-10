@@ -1,4 +1,4 @@
-## Class(es)
+## Classification
 
 1. **_Passive_**
 2. **_Active_**
