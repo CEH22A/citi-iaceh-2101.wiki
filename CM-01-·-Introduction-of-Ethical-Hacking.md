@@ -11,22 +11,3 @@
 ### Information Security
 Elements
 Attack Vector
-
-
-
-
-
-
-
-
-
-
-
-
-
-**Element(s)**
-> * Confidentiality
-> * Integrity
-> * Availability
-> * Authenticity
-> * Non-repudiation
