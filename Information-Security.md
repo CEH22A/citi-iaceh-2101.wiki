@@ -17,6 +17,10 @@
 2. **_Method_**
 3. **_Vulnerability_**
 
+[Reference](https://ceh.antosh.in/2019/11/motives-goals-and-objective-of.html)
+
+***
+
 
 Motive
 Method
