@@ -1,7 +1,27 @@
 ## Element(s)
 
 1. **_Confidentiality_**
-1. **_Integrity_**
-1. **_Availability_**
-1. **_Authenticity_**
-1. **_Non-repudiation_**
+2. **_Integrity_**
+3. **_Availability_**
+4. **_Authenticity_**
+5. **_Non-repudiation_**
+
+***
+
+
+## Attack Vector
+
+### Component(s)
+
+1. **_Motive_**
+2. **_Method_**
+3. **_Vulnerability_**
+
+
+Motive
+Method
+Vulnerability
+
+
+
+Goals, and Objective
